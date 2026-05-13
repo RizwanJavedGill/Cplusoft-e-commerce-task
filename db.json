@@ -1,0 +1,2048 @@
+{
+  "products": [
+    {
+      "id": "prod_1",
+      "title": "Classic T-Shirt",
+      "description": "Premium 100% cotton t-shirt, perfect for everyday wear. Soft, breathable, and durable fabric that keeps you comfortable all day long.",
+      "category": "Clothing",
+      "basePrice": 25,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_1_1",
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "id": "vt_1_2",
+          "name": "Color",
+          "values": [
+            "Red",
+            "Blue",
+            "Black"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_1_1",
+          "sku": "TSHIRT-S-RED",
+          "options": {
+            "Size": "S",
+            "Color": "Red"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_1_2",
+          "sku": "TSHIRT-S-BLU",
+          "options": {
+            "Size": "S",
+            "Color": "Blue"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_1_3",
+          "sku": "TSHIRT-S-BLK",
+          "options": {
+            "Size": "S",
+            "Color": "Black"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_1_4",
+          "sku": "TSHIRT-M-RED",
+          "options": {
+            "Size": "M",
+            "Color": "Red"
+          },
+          "stock": 15,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_1_5",
+          "sku": "TSHIRT-M-BLU",
+          "options": {
+            "Size": "M",
+            "Color": "Blue"
+          },
+          "stock": 5,
+          "priceOverride": 28,
+          "enabled": true
+        },
+        {
+          "id": "var_1_6",
+          "sku": "TSHIRT-M-BLK",
+          "options": {
+            "Size": "M",
+            "Color": "Black"
+          },
+          "stock": 20,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_1_7",
+          "sku": "TSHIRT-L-RED",
+          "options": {
+            "Size": "L",
+            "Color": "Red"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_1_8",
+          "sku": "TSHIRT-L-BLU",
+          "options": {
+            "Size": "L",
+            "Color": "Blue"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_1_9",
+          "sku": "TSHIRT-L-BLK",
+          "options": {
+            "Size": "L",
+            "Color": "Black"
+          },
+          "stock": 9,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_1_10",
+          "sku": "TSHIRT-XL-RED",
+          "options": {
+            "Size": "XL",
+            "Color": "Red"
+          },
+          "stock": 4,
+          "priceOverride": 27,
+          "enabled": true
+        },
+        {
+          "id": "var_1_11",
+          "sku": "TSHIRT-XL-BLU",
+          "options": {
+            "Size": "XL",
+            "Color": "Blue"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_1_12",
+          "sku": "TSHIRT-XL-BLK",
+          "options": {
+            "Size": "XL",
+            "Color": "Black"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "prod_2",
+      "title": "Running Sneakers",
+      "description": "Lightweight and responsive running shoes engineered for performance. Features advanced cushioning technology and breathable mesh upper for maximum comfort during runs.",
+      "category": "Footwear",
+      "basePrice": 89,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_2_1",
+          "name": "Size",
+          "values": [
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "id": "vt_2_2",
+          "name": "Color",
+          "values": [
+            "Black",
+            "White"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_2_1",
+          "sku": "SNKR-8-BLK",
+          "options": {
+            "Size": "8",
+            "Color": "Black"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_2_2",
+          "sku": "SNKR-8-WHT",
+          "options": {
+            "Size": "8",
+            "Color": "White"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_2_3",
+          "sku": "SNKR-9-BLK",
+          "options": {
+            "Size": "9",
+            "Color": "Black"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_2_4",
+          "sku": "SNKR-9-WHT",
+          "options": {
+            "Size": "9",
+            "Color": "White"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_2_5",
+          "sku": "SNKR-10-BLK",
+          "options": {
+            "Size": "10",
+            "Color": "Black"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_2_6",
+          "sku": "SNKR-10-WHT",
+          "options": {
+            "Size": "10",
+            "Color": "White"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_2_7",
+          "sku": "SNKR-11-BLK",
+          "options": {
+            "Size": "11",
+            "Color": "Black"
+          },
+          "stock": 4,
+          "priceOverride": 95,
+          "enabled": true
+        },
+        {
+          "id": "var_2_8",
+          "sku": "SNKR-11-WHT",
+          "options": {
+            "Size": "11",
+            "Color": "White"
+          },
+          "stock": 2,
+          "priceOverride": 95,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_3",
+      "title": "Wireless Headphones",
+      "description": "Premium over-ear wireless headphones with 30-hour battery life, active noise cancellation, and studio-quality sound. Foldable design for easy portability.",
+      "category": "Electronics",
+      "basePrice": 149,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_3_1",
+          "name": "Color",
+          "values": [
+            "Black",
+            "Silver",
+            "Rose Gold"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_3_1",
+          "sku": "HDPH-BLK",
+          "options": {
+            "Color": "Black"
+          },
+          "stock": 15,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_3_2",
+          "sku": "HDPH-SLV",
+          "options": {
+            "Color": "Silver"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_3_3",
+          "sku": "HDPH-RGD",
+          "options": {
+            "Color": "Rose Gold"
+          },
+          "stock": 5,
+          "priceOverride": 159,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_4",
+      "title": "Genuine Leather Wallet",
+      "description": "Slim bifold wallet crafted from full-grain genuine leather. Features 6 card slots, 2 bill compartments, and RFID blocking technology to protect your cards.",
+      "category": "Accessories",
+      "basePrice": 45,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_4_1",
+          "name": "Color",
+          "values": [
+            "Brown",
+            "Black",
+            "Tan"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_4_1",
+          "sku": "WLLT-BRN",
+          "options": {
+            "Color": "Brown"
+          },
+          "stock": 20,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_4_2",
+          "sku": "WLLT-BLK",
+          "options": {
+            "Color": "Black"
+          },
+          "stock": 18,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_4_3",
+          "sku": "WLLT-TAN",
+          "options": {
+            "Color": "Tan"
+          },
+          "stock": 10,
+          "priceOverride": 49,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_5",
+      "title": "Ceramic Coffee Mug",
+      "description": "Handcrafted ceramic coffee mug with a comfortable ergonomic handle. Microwave and dishwasher safe. Perfect for your morning coffee or afternoon tea.",
+      "category": "Home & Living",
+      "basePrice": 18,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_5_1",
+          "name": "Size",
+          "values": [
+            "12oz",
+            "16oz"
+          ]
+        },
+        {
+          "id": "vt_5_2",
+          "name": "Color",
+          "values": [
+            "White",
+            "Black",
+            "Navy"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_5_1",
+          "sku": "MUG-12-WHT",
+          "options": {
+            "Size": "12oz",
+            "Color": "White"
+          },
+          "stock": 25,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_5_2",
+          "sku": "MUG-12-BLK",
+          "options": {
+            "Size": "12oz",
+            "Color": "Black"
+          },
+          "stock": 20,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_5_3",
+          "sku": "MUG-12-NVY",
+          "options": {
+            "Size": "12oz",
+            "Color": "Navy"
+          },
+          "stock": 15,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_5_4",
+          "sku": "MUG-16-WHT",
+          "options": {
+            "Size": "16oz",
+            "Color": "White"
+          },
+          "stock": 18,
+          "priceOverride": 22,
+          "enabled": true
+        },
+        {
+          "id": "var_5_5",
+          "sku": "MUG-16-BLK",
+          "options": {
+            "Size": "16oz",
+            "Color": "Black"
+          },
+          "stock": 12,
+          "priceOverride": 22,
+          "enabled": true
+        },
+        {
+          "id": "var_5_6",
+          "sku": "MUG-16-NVY",
+          "options": {
+            "Size": "16oz",
+            "Color": "Navy"
+          },
+          "stock": 8,
+          "priceOverride": 22,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_6",
+      "title": "Smart Watch",
+      "description": "Feature-packed smartwatch with health monitoring, GPS, and a 7-day battery life. Water resistant up to 50 meters. Compatible with iOS and Android.",
+      "category": "Electronics",
+      "basePrice": 299,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_6_1",
+          "name": "Case Size",
+          "values": [
+            "41mm",
+            "45mm"
+          ]
+        },
+        {
+          "id": "vt_6_2",
+          "name": "Band Color",
+          "values": [
+            "Midnight",
+            "Starlight",
+            "Red"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_6_1",
+          "sku": "SWTCH-41-MID",
+          "options": {
+            "Case Size": "41mm",
+            "Band Color": "Midnight"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_6_2",
+          "sku": "SWTCH-41-STL",
+          "options": {
+            "Case Size": "41mm",
+            "Band Color": "Starlight"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_6_3",
+          "sku": "SWTCH-41-RED",
+          "options": {
+            "Case Size": "41mm",
+            "Band Color": "Red"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_6_4",
+          "sku": "SWTCH-45-MID",
+          "options": {
+            "Case Size": "45mm",
+            "Band Color": "Midnight"
+          },
+          "stock": 7,
+          "priceOverride": 329,
+          "enabled": true
+        },
+        {
+          "id": "var_6_5",
+          "sku": "SWTCH-45-STL",
+          "options": {
+            "Case Size": "45mm",
+            "Band Color": "Starlight"
+          },
+          "stock": 4,
+          "priceOverride": 329,
+          "enabled": true
+        },
+        {
+          "id": "var_6_6",
+          "sku": "SWTCH-45-RED",
+          "options": {
+            "Case Size": "45mm",
+            "Band Color": "Red"
+          },
+          "stock": 0,
+          "priceOverride": 329,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_7",
+      "title": "Denim Jacket",
+      "description": "Classic denim jacket with a relaxed fit and sturdy construction. Features two chest pockets, two side pockets, and button-up front closure. A wardrobe staple for any season.",
+      "category": "Clothing",
+      "basePrice": 79,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_7_1",
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "id": "vt_7_2",
+          "name": "Wash",
+          "values": [
+            "Light",
+            "Dark"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_7_1",
+          "sku": "DENIM-S-LGT",
+          "options": {
+            "Size": "S",
+            "Wash": "Light"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_7_2",
+          "sku": "DENIM-S-DRK",
+          "options": {
+            "Size": "S",
+            "Wash": "Dark"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_7_3",
+          "sku": "DENIM-M-LGT",
+          "options": {
+            "Size": "M",
+            "Wash": "Light"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_7_4",
+          "sku": "DENIM-M-DRK",
+          "options": {
+            "Size": "M",
+            "Wash": "Dark"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_7_5",
+          "sku": "DENIM-L-LGT",
+          "options": {
+            "Size": "L",
+            "Wash": "Light"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_7_6",
+          "sku": "DENIM-L-DRK",
+          "options": {
+            "Size": "L",
+            "Wash": "Dark"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_7_7",
+          "sku": "DENIM-XL-LGT",
+          "options": {
+            "Size": "XL",
+            "Wash": "Light"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_7_8",
+          "sku": "DENIM-XL-DRK",
+          "options": {
+            "Size": "XL",
+            "Wash": "Dark"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_8",
+      "title": "Yoga Pants",
+      "description": "High-waisted yoga pants made from 4-way stretch fabric with moisture-wicking technology. Features a hidden waistband pocket and flatlock seams to prevent chafing during intense workouts.",
+      "category": "Clothing",
+      "basePrice": 55,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_8_1",
+          "name": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L"
+          ]
+        },
+        {
+          "id": "vt_8_2",
+          "name": "Color",
+          "values": [
+            "Black",
+            "Navy",
+            "Burgundy"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_8_1",
+          "sku": "YOGA-XS-BLK",
+          "options": {
+            "Size": "XS",
+            "Color": "Black"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_8_2",
+          "sku": "YOGA-XS-NVY",
+          "options": {
+            "Size": "XS",
+            "Color": "Navy"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_8_3",
+          "sku": "YOGA-S-BLK",
+          "options": {
+            "Size": "S",
+            "Color": "Black"
+          },
+          "stock": 14,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_8_4",
+          "sku": "YOGA-S-NVY",
+          "options": {
+            "Size": "S",
+            "Color": "Navy"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_8_5",
+          "sku": "YOGA-S-BRG",
+          "options": {
+            "Size": "S",
+            "Color": "Burgundy"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_8_6",
+          "sku": "YOGA-M-BLK",
+          "options": {
+            "Size": "M",
+            "Color": "Black"
+          },
+          "stock": 18,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_8_7",
+          "sku": "YOGA-M-NVY",
+          "options": {
+            "Size": "M",
+            "Color": "Navy"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_8_8",
+          "sku": "YOGA-M-BRG",
+          "options": {
+            "Size": "M",
+            "Color": "Burgundy"
+          },
+          "stock": 9,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_8_9",
+          "sku": "YOGA-L-BLK",
+          "options": {
+            "Size": "L",
+            "Color": "Black"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_8_10",
+          "sku": "YOGA-L-NVY",
+          "options": {
+            "Size": "L",
+            "Color": "Navy"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_8_11",
+          "sku": "YOGA-L-BRG",
+          "options": {
+            "Size": "L",
+            "Color": "Burgundy"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_9",
+      "title": "Polo Shirt",
+      "description": "Classic piqué polo shirt with a refined collar and two-button placket. Made from 100% combed cotton for a soft feel. Suitable for both casual and smart-casual occasions.",
+      "category": "Clothing",
+      "basePrice": 42,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_9_1",
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ]
+        },
+        {
+          "id": "vt_9_2",
+          "name": "Color",
+          "values": [
+            "White",
+            "Navy",
+            "Forest Green"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_9_1",
+          "sku": "POLO-S-WHT",
+          "options": {
+            "Size": "S",
+            "Color": "White"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_9_2",
+          "sku": "POLO-M-WHT",
+          "options": {
+            "Size": "M",
+            "Color": "White"
+          },
+          "stock": 15,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_9_3",
+          "sku": "POLO-M-NVY",
+          "options": {
+            "Size": "M",
+            "Color": "Navy"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_9_4",
+          "sku": "POLO-L-WHT",
+          "options": {
+            "Size": "L",
+            "Color": "White"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_9_5",
+          "sku": "POLO-L-NVY",
+          "options": {
+            "Size": "L",
+            "Color": "Navy"
+          },
+          "stock": 9,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_9_6",
+          "sku": "POLO-L-GRN",
+          "options": {
+            "Size": "L",
+            "Color": "Forest Green"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_9_7",
+          "sku": "POLO-XL-NVY",
+          "options": {
+            "Size": "XL",
+            "Color": "Navy"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_9_8",
+          "sku": "POLO-XL-GRN",
+          "options": {
+            "Size": "XL",
+            "Color": "Forest Green"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_10",
+      "title": "Canvas High-Top Sneakers",
+      "description": "Retro-inspired high-top canvas sneakers with a vulcanized rubber sole. Timeless style meets everyday comfort with padded collar and OrthoLite insole for all-day wear.",
+      "category": "Footwear",
+      "basePrice": 65,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1463100099107-aa0980c362e6?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_10_1",
+          "name": "Size",
+          "values": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "id": "vt_10_2",
+          "name": "Color",
+          "values": [
+            "White",
+            "Black",
+            "Red"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_10_1",
+          "sku": "HIGHTOP-7-WHT",
+          "options": {
+            "Size": "7",
+            "Color": "White"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_10_2",
+          "sku": "HIGHTOP-8-WHT",
+          "options": {
+            "Size": "8",
+            "Color": "White"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_10_3",
+          "sku": "HIGHTOP-8-BLK",
+          "options": {
+            "Size": "8",
+            "Color": "Black"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_10_4",
+          "sku": "HIGHTOP-9-WHT",
+          "options": {
+            "Size": "9",
+            "Color": "White"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_10_5",
+          "sku": "HIGHTOP-9-BLK",
+          "options": {
+            "Size": "9",
+            "Color": "Black"
+          },
+          "stock": 9,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_10_6",
+          "sku": "HIGHTOP-9-RED",
+          "options": {
+            "Size": "9",
+            "Color": "Red"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_10_7",
+          "sku": "HIGHTOP-10-BLK",
+          "options": {
+            "Size": "10",
+            "Color": "Black"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_10_8",
+          "sku": "HIGHTOP-10-RED",
+          "options": {
+            "Size": "10",
+            "Color": "Red"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_10_9",
+          "sku": "HIGHTOP-11-BLK",
+          "options": {
+            "Size": "11",
+            "Color": "Black"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_11",
+      "title": "Leather Chelsea Boots",
+      "description": "Elegant Chelsea boots crafted from genuine leather with elastic side panels for easy slip-on. Features a low block heel and rubber outsole for traction. Perfect for office or evening wear.",
+      "category": "Footwear",
+      "basePrice": 135,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1605812860427-4024433a70fd?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_11_1",
+          "name": "Size",
+          "values": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "id": "vt_11_2",
+          "name": "Color",
+          "values": [
+            "Black",
+            "Cognac"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_11_1",
+          "sku": "CHLS-7-BLK",
+          "options": {
+            "Size": "7",
+            "Color": "Black"
+          },
+          "stock": 4,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_11_2",
+          "sku": "CHLS-8-BLK",
+          "options": {
+            "Size": "8",
+            "Color": "Black"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_11_3",
+          "sku": "CHLS-8-COG",
+          "options": {
+            "Size": "8",
+            "Color": "Cognac"
+          },
+          "stock": 5,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_11_4",
+          "sku": "CHLS-9-BLK",
+          "options": {
+            "Size": "9",
+            "Color": "Black"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_11_5",
+          "sku": "CHLS-9-COG",
+          "options": {
+            "Size": "9",
+            "Color": "Cognac"
+          },
+          "stock": 7,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_11_6",
+          "sku": "CHLS-10-BLK",
+          "options": {
+            "Size": "10",
+            "Color": "Black"
+          },
+          "stock": 3,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_11_7",
+          "sku": "CHLS-10-COG",
+          "options": {
+            "Size": "10",
+            "Color": "Cognac"
+          },
+          "stock": 2,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_11_8",
+          "sku": "CHLS-11-BLK",
+          "options": {
+            "Size": "11",
+            "Color": "Black"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_12",
+      "title": "Slide Sandals",
+      "description": "Minimalist slide sandals with a contoured footbed and water-resistant synthetic upper. Lightweight and packable, perfect for the beach, pool, or casual summer outings.",
+      "category": "Footwear",
+      "basePrice": 35,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_12_1",
+          "name": "Size",
+          "values": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "id": "vt_12_2",
+          "name": "Color",
+          "values": [
+            "Black",
+            "White",
+            "Coral"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_12_1",
+          "sku": "SLDE-7-BLK",
+          "options": {
+            "Size": "7",
+            "Color": "Black"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_12_2",
+          "sku": "SLDE-8-BLK",
+          "options": {
+            "Size": "8",
+            "Color": "Black"
+          },
+          "stock": 14,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_12_3",
+          "sku": "SLDE-8-WHT",
+          "options": {
+            "Size": "8",
+            "Color": "White"
+          },
+          "stock": 9,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_12_4",
+          "sku": "SLDE-9-BLK",
+          "options": {
+            "Size": "9",
+            "Color": "Black"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_12_5",
+          "sku": "SLDE-9-CRL",
+          "options": {
+            "Size": "9",
+            "Color": "Coral"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_12_6",
+          "sku": "SLDE-10-BLK",
+          "options": {
+            "Size": "10",
+            "Color": "Black"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_13",
+      "title": "Portable Bluetooth Speaker",
+      "description": "360-degree surround sound speaker with 20-hour playtime, IPX7 waterproofing, and built-in microphone for hands-free calls. Connect two units for true stereo sound.",
+      "category": "Electronics",
+      "basePrice": 79,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_13_1",
+          "name": "Color",
+          "values": [
+            "Black",
+            "Blue",
+            "Red"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_13_1",
+          "sku": "SPKR-BLK",
+          "options": {
+            "Color": "Black"
+          },
+          "stock": 20,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_13_2",
+          "sku": "SPKR-BLU",
+          "options": {
+            "Color": "Blue"
+          },
+          "stock": 15,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_13_3",
+          "sku": "SPKR-RED",
+          "options": {
+            "Color": "Red"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_14",
+      "title": "Adjustable Laptop Stand",
+      "description": "Ergonomic aluminum laptop stand with 6 height and angle adjustments. Foldable and portable design weighing only 1.1 lbs. Compatible with laptops from 10 to 17 inches.",
+      "category": "Electronics",
+      "basePrice": 49,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_14_1",
+          "name": "Color",
+          "values": [
+            "Silver",
+            "Space Gray"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_14_1",
+          "sku": "LSTND-SLV",
+          "options": {
+            "Color": "Silver"
+          },
+          "stock": 25,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_14_2",
+          "sku": "LSTND-SGR",
+          "options": {
+            "Color": "Space Gray"
+          },
+          "stock": 18,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_15",
+      "title": "Mechanical Keyboard",
+      "description": "Compact TKL mechanical keyboard with per-key RGB lighting and programmable macros. Available in tactile or linear switches. Detachable USB-C braided cable included.",
+      "category": "Electronics",
+      "basePrice": 109,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_15_1",
+          "name": "Switch",
+          "values": [
+            "Brown (Tactile)",
+            "Red (Linear)"
+          ]
+        },
+        {
+          "id": "vt_15_2",
+          "name": "Color",
+          "values": [
+            "White",
+            "Black"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_15_1",
+          "sku": "KBRD-BRN-WHT",
+          "options": {
+            "Switch": "Brown (Tactile)",
+            "Color": "White"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_15_2",
+          "sku": "KBRD-BRN-BLK",
+          "options": {
+            "Switch": "Brown (Tactile)",
+            "Color": "Black"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_15_3",
+          "sku": "KBRD-RED-WHT",
+          "options": {
+            "Switch": "Red (Linear)",
+            "Color": "White"
+          },
+          "stock": 6,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_15_4",
+          "sku": "KBRD-RED-BLK",
+          "options": {
+            "Switch": "Red (Linear)",
+            "Color": "Black"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_16",
+      "title": "Polarized Sunglasses",
+      "description": "Classic aviator-style sunglasses with polarized UV400 lenses to eliminate glare. Lightweight stainless steel frame with spring hinges for a comfortable all-day fit.",
+      "category": "Accessories",
+      "basePrice": 58,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_16_1",
+          "name": "Lens Color",
+          "values": [
+            "Gray",
+            "Brown",
+            "Green"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_16_1",
+          "sku": "SGLSS-GRY",
+          "options": {
+            "Lens Color": "Gray"
+          },
+          "stock": 18,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_16_2",
+          "sku": "SGLSS-BRN",
+          "options": {
+            "Lens Color": "Brown"
+          },
+          "stock": 14,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_16_3",
+          "sku": "SGLSS-GRN",
+          "options": {
+            "Lens Color": "Green"
+          },
+          "stock": 8,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_17",
+      "title": "Canvas Backpack",
+      "description": "Durable waxed canvas backpack with 25L capacity and a padded 15-inch laptop compartment. Multiple organiser pockets and water-bottle holder. Ideal for commuters and travellers.",
+      "category": "Accessories",
+      "basePrice": 89,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_17_1",
+          "name": "Color",
+          "values": [
+            "Olive",
+            "Navy",
+            "Black"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_17_1",
+          "sku": "BKPK-OLV",
+          "options": {
+            "Color": "Olive"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_17_2",
+          "sku": "BKPK-NVY",
+          "options": {
+            "Color": "Navy"
+          },
+          "stock": 10,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_17_3",
+          "sku": "BKPK-BLK",
+          "options": {
+            "Color": "Black"
+          },
+          "stock": 15,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_18",
+      "title": "Stainless Steel Water Bottle",
+      "description": "Double-wall vacuum insulated water bottle that keeps drinks cold for 24 hours and hot for 12 hours. BPA-free and leak-proof lid. Perfect for the gym, office, or outdoors.",
+      "category": "Accessories",
+      "basePrice": 32,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_18_1",
+          "name": "Size",
+          "values": [
+            "18oz",
+            "32oz"
+          ]
+        },
+        {
+          "id": "vt_18_2",
+          "name": "Color",
+          "values": [
+            "Matte Black",
+            "Sage",
+            "Sand"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_18_1",
+          "sku": "BTTLE-18-BLK",
+          "options": {
+            "Size": "18oz",
+            "Color": "Matte Black"
+          },
+          "stock": 20,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_18_2",
+          "sku": "BTTLE-18-SGE",
+          "options": {
+            "Size": "18oz",
+            "Color": "Sage"
+          },
+          "stock": 15,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_18_3",
+          "sku": "BTTLE-18-SND",
+          "options": {
+            "Size": "18oz",
+            "Color": "Sand"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_18_4",
+          "sku": "BTTLE-32-BLK",
+          "options": {
+            "Size": "32oz",
+            "Color": "Matte Black"
+          },
+          "stock": 18,
+          "priceOverride": 38,
+          "enabled": true
+        },
+        {
+          "id": "var_18_5",
+          "sku": "BTTLE-32-SGE",
+          "options": {
+            "Size": "32oz",
+            "Color": "Sage"
+          },
+          "stock": 10,
+          "priceOverride": 38,
+          "enabled": true
+        },
+        {
+          "id": "var_18_6",
+          "sku": "BTTLE-32-SND",
+          "options": {
+            "Size": "32oz",
+            "Color": "Sand"
+          },
+          "stock": 8,
+          "priceOverride": 38,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_19",
+      "title": "Linen Throw Pillow",
+      "description": "Soft linen blend throw pillow with a removable, machine-washable cover secured by a hidden zipper. Filled with hypoallergenic polyfill insert. Adds a refined touch to any sofa or bed.",
+      "category": "Home & Living",
+      "basePrice": 28,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1579656381226-5fc0f0100c3b?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_19_1",
+          "name": "Size",
+          "values": [
+            "18x18",
+            "20x20"
+          ]
+        },
+        {
+          "id": "vt_19_2",
+          "name": "Color",
+          "values": [
+            "Ivory",
+            "Sage",
+            "Terracotta"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_19_1",
+          "sku": "PILW-18-IVY",
+          "options": {
+            "Size": "18x18",
+            "Color": "Ivory"
+          },
+          "stock": 20,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_19_2",
+          "sku": "PILW-18-SGE",
+          "options": {
+            "Size": "18x18",
+            "Color": "Sage"
+          },
+          "stock": 15,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_19_3",
+          "sku": "PILW-18-TRC",
+          "options": {
+            "Size": "18x18",
+            "Color": "Terracotta"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_19_4",
+          "sku": "PILW-20-IVY",
+          "options": {
+            "Size": "20x20",
+            "Color": "Ivory"
+          },
+          "stock": 14,
+          "priceOverride": 34,
+          "enabled": true
+        },
+        {
+          "id": "var_19_5",
+          "sku": "PILW-20-SGE",
+          "options": {
+            "Size": "20x20",
+            "Color": "Sage"
+          },
+          "stock": 10,
+          "priceOverride": 34,
+          "enabled": true
+        },
+        {
+          "id": "var_19_6",
+          "sku": "PILW-20-TRC",
+          "options": {
+            "Size": "20x20",
+            "Color": "Terracotta"
+          },
+          "stock": 8,
+          "priceOverride": 34,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_20",
+      "title": "Soy Wax Scented Candle",
+      "description": "Hand-poured soy wax candle with a cotton wick and long burn time of up to 55 hours. Free from parabens and phthalates. Available in calming, woody, and fresh fragrance families.",
+      "category": "Home & Living",
+      "basePrice": 24,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1602178827895-0bd4d8f9e219?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_20_1",
+          "name": "Scent",
+          "values": [
+            "Lavender & Cedar",
+            "Sandalwood & Vanilla",
+            "Sea Salt & Sage"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_20_1",
+          "sku": "CNDL-LAV",
+          "options": {
+            "Scent": "Lavender & Cedar"
+          },
+          "stock": 30,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_20_2",
+          "sku": "CNDL-SND",
+          "options": {
+            "Scent": "Sandalwood & Vanilla"
+          },
+          "stock": 25,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_20_3",
+          "sku": "CNDL-SEA",
+          "options": {
+            "Scent": "Sea Salt & Sage"
+          },
+          "stock": 20,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_21",
+      "title": "Bamboo Cutting Board Set",
+      "description": "Set of 3 organic bamboo cutting boards in small, medium, and large sizes. Naturally antimicrobial and knife-friendly surface. Easy-grip handles and juice grooves on the large board.",
+      "category": "Home & Living",
+      "basePrice": 38,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [],
+      "variants": []
+    },
+    {
+      "id": "prod_22",
+      "title": "LED Desk Lamp",
+      "description": "Architect-style LED desk lamp with 5 colour temperatures and 5 brightness levels. USB-A charging port built into the base. Touch-sensitive controls and memory function retain your last settings.",
+      "category": "Home & Living",
+      "basePrice": 55,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_22_1",
+          "name": "Color",
+          "values": [
+            "White",
+            "Black"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_22_1",
+          "sku": "LAMP-WHT",
+          "options": {
+            "Color": "White"
+          },
+          "stock": 15,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_22_2",
+          "sku": "LAMP-BLK",
+          "options": {
+            "Color": "Black"
+          },
+          "stock": 12,
+          "priceOverride": null,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "prod_new_1",
+      "title": "Wireless Headphones",
+      "description": "Over-ear noise-cancelling wireless headphones with 30-hour battery life and premium sound quality.",
+      "category": "Electronics",
+      "basePrice": 129.99,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [],
+      "variants": []
+    },
+    {
+      "id": "prod_new_2",
+      "title": "Running Sneakers",
+      "description": "Lightweight performance running shoes with breathable mesh upper and responsive cushioning sole.",
+      "category": "Footwear",
+      "basePrice": 89.99,
+      "status": "active",
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop"
+      ],
+      "variantTypes": [
+        {
+          "id": "vt_new_1",
+          "name": "Size",
+          "values": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "id": "vt_new_2",
+          "name": "Color",
+          "values": [
+            "White",
+            "Black",
+            "Red"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_new_1",
+          "sku": "SNKR-7-WHT",
+          "options": {
+            "Size": "7",
+            "Color": "White"
+          },
+          "stock": 15,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_new_2",
+          "sku": "SNKR-8-WHT",
+          "options": {
+            "Size": "8",
+            "Color": "White"
+          },
+          "stock": 20,
+          "priceOverride": null,
+          "enabled": true
+        },
+        {
+          "id": "var_new_3",
+          "sku": "SNKR-9-BLK",
+          "options": {
+            "Size": "9",
+            "Color": "Black"
+          },
+          "stock": 10,
+          "priceOverride": 94.99,
+          "enabled": true
+        },
+        {
+          "id": "var_new_4",
+          "sku": "SNKR-10-RED",
+          "options": {
+            "Size": "10",
+            "Color": "Red"
+          },
+          "stock": 0,
+          "priceOverride": null,
+          "enabled": false
+        }
+      ]
+    }
+  ],
+  "cart": [
+    {
+      "productId": "prod_1",
+      "variantId": "var_1_5",
+      "quantity": 6,
+      "id": 1
+    },
+    {
+      "productId": "prod_3",
+      "variantId": "var_3_3",
+      "quantity": 5,
+      "id": 2
+    },
+    {
+      "productId": "prod_2",
+      "variantId": "var_2_1",
+      "quantity": 1,
+      "id": 3
+    }
+  ]
+}

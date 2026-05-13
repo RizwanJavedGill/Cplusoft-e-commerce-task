@@ -1,0 +1,1 @@
+export { ProductCreate } from './ProductCreate';
